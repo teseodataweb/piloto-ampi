@@ -1,0 +1,545 @@
+<!DOCTYPE html>
+<html lang="en">
+
+
+<!-- Mirrored from edutics.temptics.com/ by HTTrack Website Copier/3.x [XR&CO'2014], Thu, 19 Jun 2025 23:05:50 GMT -->
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Piloto Plataforma | AMPI RIVIERA NAYARIT</title>
+    <link rel="shortcut icon" href="favicon.png" type="image/x-icon">
+
+    <!-- plugins & libraries css -->
+    <link rel="stylesheet" href="assets/vendor/swiper/swiper-bundle.min.css">
+    <link rel="stylesheet" href="assets/vendor/font-awesome/all.min.css">
+    <link rel="stylesheet" href="assets/vendor/slim-select/slimselect.css">
+
+    <!-- tailwind css -->
+    <link rel="stylesheet" href="src/output.css">
+
+    <!-- custom css -->
+    <link rel="stylesheet" href="assets/css/style.css">
+    <!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-HNXC8ECL83"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-HNXC8ECL83');
+</script>
+<script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+
+</head>
+
+<body>
+    <div class="ed-overlay group">
+        <div class="fixed inset-0 z-[100] group-[.active]:bg-edblue/80 duration-[400ms] pointer-events-none group-[.active]:pointer-events-auto"></div>
+    </div>
+
+    <!-- cart -->
+    <div class="ed-cart-bar group">
+        <div class="w-[420px] max-w-full fixed z-[999] right-0 top-0 h-full bg-white flex flex-col translate-x-[100%] duration-[400ms] group-[.active]:translate-x-0">
+            <!-- heading -->
+            <div class="flex items-center justify-between px-[25px] border-b border-edgray/20 pb-[23px] pt-[22px]">
+                <h5 class="text-[20px]">My Cart List</h5>
+                <h6>(03 Items)</h6>
+            </div>
+
+            <!-- cart items -->
+            <div>
+                <!-- single cart item -->
+                <div class="flex items-center gap-[20px] py-[30px] px-[25px] border-b border-edgray/20">
+                    <img src="assets/img/cart-item-1.jpg" alt="Cart Item Image" class="rounded-[10px] shrink-0">
+                    <div class="grow">
+                        <h6 class="font-medium text-[18px] text-edblue"><a href="course-details.html" class="hover:text-edpurple">Web Development</a></h6>
+                        <h6 class="font-medium text-edgray">$15.00</h6>
+                    </div>
+                    <button class="text-[20px] text-edgray shrink-0 hover:text-edpurple">x</button>
+                </div>
+
+                <!-- single cart item -->
+                <div class="flex items-center gap-[20px] py-[30px] px-[25px] border-b border-edgray/20">
+                    <img src="assets/img/cart-item-2.jpg" alt="Cart Item Image" class="rounded-[10px] shrink-0">
+                    <div class="grow">
+                        <h6 class="font-medium text-[18px] text-edblue"><a href="course-details.html" class="hover:text-edpurple">Digital Marketing</a></h6>
+                        <h6 class="font-medium text-edgray">$15.00</h6>
+                    </div>
+                    <button class="text-[20px] text-edgray shrink-0 hover:text-edpurple">x</button>
+                </div>
+
+                <!-- single cart item -->
+                <div class="flex items-center gap-[20px] py-[30px] px-[25px] border-b border-edgray/20">
+                    <img src="assets/img/cart-item-3.jpg" alt="Cart Item Image" class="rounded-[10px] shrink-0">
+                    <div class="grow">
+                        <h6 class="font-medium text-[18px] text-edblue"><a href="course-details.html" class="hover:text-edpurple">WordPress Development</a></h6>
+                        <h6 class="font-medium text-edgray">$15.00</h6>
+                    </div>
+                    <button class="text-[20px] text-edgray shrink-0 hover:text-edpurple">x</button>
+                </div>
+            </div>
+
+            <!-- cart bottom -->
+            <div class="mt-auto px-[25px] mb-[30px]">
+                <div class="flex items-center justify-between font-medium text-[18px] text-edblue mb-[33px]">
+                    <span>Total</span>
+                    <span>$999</span>
+                </div>
+                <div class="space-y-[15px]">
+                    <a href="#" class="ed-btn w-full !rounded-[10px] !bg-transparent border border-edblue !text-edblue hover:!bg-edblue hover:!text-white">Proceed to checkout</a>
+                    <a href="#" class="ed-btn w-full !rounded-[10px]">Proceed to checkout</a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- search -->
+    <div class="ed-search group">
+        <form action="#" class="bg-white fixed z-[100] top-[50%] left-[50%] -translate-x-[50%] -translate-y-[50%] h-[100px] md:h-[70px] xxs:h-[50px] w-[1224px] max-w-[95%] flex gap-[10px] rounded-full overflow-hidden px-[40px] xxs:px-[20px] pointer-events-none opacity-0 group-[.active]:pointer-events-auto group-[.active]:opacity-100 duration-[400ms]">
+            <input type="search" name="ed-search" placeholder="Search Here..." class="bg-transparent w-full focus:outline-none">
+            <button class="text-[25px] md:text-[22px] xxs:text-[20px]"><i class="fa-solid fa-magnifying-glass"></i></button>
+        </form>
+    </div>
+
+    <!-- sidebar -->
+    <div class="ed-sidebar">
+        <div class="translate-x-[100%] transition-transform ease-linear duration-300 fixed right-0 w-full max-w-[25%] xl:max-w-[30%] lg:max-w-[40%] md:max-w-[50%] sm:max-w-[60%] xxs:max-w-full bg-white h-full z-[999] overflow-auto">
+            <!-- heading -->
+            <div class="ed-sidebar-heading p-[20px] lg:p-[20px] border-b border-edgray/20">
+                <div class="logo flex justify-between items-center">
+                    <a href="index-2.html"><img src="assets/img/logo.png" alt="logo"></a>
+
+                    <button type="button" class="ed-sidebar-close-btn border border-edgray/20 w-[45px] aspect-square shrink-0 text-black text-[22px] rounded-full hover:text-edpurple"><i class="fa-solid fa-xmark"></i></button>
+                </div>
+            </div>
+
+            <!-- mobile menu -->
+            <div class="ed-header-nav-in-mobile"></div>
+        </div>
+    </div>
+
+
+    <!-- HEADER SECTION START -->
+    <header class="bg-edblue ed-header--2 relative z-[2] px-[7.9%] xxxxl:px-[6.5%] xxxl:px-[1%] lg:px-[15px] py-[25px] xxs:py-[16px] flex items-center justify-between to-be-fixed">
+        <div class="logo xxs:max-w-[40%]"><a href="https://ampirivieranayarit.com/"><img src="assets/img/logoampi.png" alt="logo" class="logo AMPI Riviera NAY"></a></div>
+
+        <div class="flex lg:items-center lg:gap-[30px]">
+            <div class="flex lg:flex-col items-center gap-[60px] xxl:gap-[25px] xl:gap-[30px] md:gap-y-[15px]">
+
+                <!-- nav -->
+                <ul class="to-go-to-sidebar-in-mobile ed-header-nav flex lg:flex-col gap-x-[43px] xxl:gap-x-[33px] font-kanit text-[17px] font-normal">
+                    <li class="has-sub-menu relative">
+                        <a href="https://ampirivieranayarit.com/" role="button">AMPI RIVIERA NAYARIT</a>
+                    </li>
+                </ul>
+            </div>
+
+            <!-- mobile menu button -->
+            <button type="button" class="ed-mobile-menu-open-btn hidden lg:inline-block text-white text-[18px] hover:text-edyellow"><i class="fa-solid fa-bars"></i></button>
+        </div>
+    </header>
+    <!-- HEADER SECTION END -->
+
+
+    <main>
+<!-- BANNER SECTION START -->
+<section class="ed-2-banner bg-edoffwhite pt-[120px] pb-[190px] relative z-[1] overflow-hidden">
+    <div class="container max-w-[71.6%] xxxl:max-w-[86.5%] xxl:max-w-[90.6%] mx-auto">
+      <div class="flex md:flex-col gap-x-[112px] gap-y-[40px] items-center">
+        <!-- banner text -->
+        <div class="max-w-[49%] xxxl:max-w-[45.5%] md:max-w-full shrink-0">
+          <h6 class="ed-section-sub-title !text-black before:!content-none">
+            Piloto de Plataforma · <span class="text-edpurple">AMPI</span> Riviera Nayarit
+          </h6>
+  
+          <h1 class="font-medium text-[clamp(35px,5.4vw,80px)] text-edblue tracking-tight leading-[1.12] mb-[25px]">
+            Inscripción al <span class="font-bold">
+              <span class="inline-block text-edpurple relative before:absolute before:left-0 before:top-[calc(100%-6px)] before:w-[240px] before:h-[21px] before:bg-[url('assets/img/banner-2-title-vector.svg')]">piloto</span>
+            </span> (15 lugares)
+          </h1>
+  
+          <p class="text-edgray font-medium mb-[41px]">
+            Regístrate con tus datos <strong>exactamente como están en Flexmls</strong>:
+            Nombre, Correo, Teléfono, Agencia y Tipo (Afiliado o Asociado).
+          </p>
+  
+          <div class="flex flex-wrap gap-[10px]">
+            <a href="#formcontact" class="ed-btn !bg-transparent border border-edpurple !text-edpurple hover:!bg-edpurple hover:!text-white">
+              Inscribirme al piloto
+            </a>
+            <a href="#pilot-info" class="ed-btn !bg-transparent border border-black !text-black hover:!bg-black hover:!text-white">
+              Ver detalles del piloto
+            </a>
+          </div>
+        </div>
+  
+        <!-- banner image -->
+        <div class="max-w-[100%] md:max-w-full">
+          <div class="w-max relative z-[1] flex gap-[30px] items-center">
+            <img src="assets/img/piloto-ampi-1.png" alt="AMPI Riviera Nayarit — Piloto" class="border-[10px] border-white rounded-[20px] max-w-[241px] aspect-[261/366]">
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+  <!-- BANNER SECTION END -->
+  
+<!-- ABOUT SECTION START -->
+<section class="py-[120px] xl:py-[80px] md:py-[60px]">
+  <div class="mx-[19.71%] xxxl:mx-[14.71%] xxl:mx-[9.71%] xl:mx-[5.71%] md:mx-[12px]">
+    <div class="flex sm:flex-col items-start justify-between gap-[15px]">
+      <h2 class="ed-section-title">
+        ¿Por qué registrarte al piloto AMPI?
+      </h2>
+
+      <div class="max-w-[50%] sm:max-w-full mb-[60px]">
+        <p class="text-edgray2 mb-[25px]">
+          Este piloto es tu pase directo a la nueva plataforma de AMPI Riviera Nayarit: 
+          visibilidad profesional, validación de reputación y herramientas reales para promover propiedades.
+          Participar ahora te coloca entre los primeros 15 en probar funciones clave y ayudarnos a perfeccionar la experiencia.
+        </p>
+      </div>
+    </div>
+
+    <!-- Benefits grid -->
+    <div class="grid grid-cols-3 md:grid-cols-2 xxs:grid-cols-1 gap-[20px]">
+      <!-- 1 -->
+      <div class="border border-[#e5e5e5] rounded-[10px] p-[22px] hover:bg-[#F8B81F] hover:border-[#F8B81F] group">
+        <h5 class="font-semibold text-[20px] text-edblue group-hover:text-white mb-[6px]">
+          Más ojos en tus listados
+        </h5>
+        <p class="text-edgray2 group-hover:text-white/90">
+          Directorio público por agencias y asesores + catálogo de propiedades con filtros avanzados (precio, ubicación, recámaras, tipo).
+        </p>
+      </div>
+
+      <!-- 2 -->
+      <div class="border border-[#e5e5e5] rounded-[10px] p-[22px] hover:bg-[#39C0FA] hover:border-[#39C0FA] group">
+        <h5 class="font-semibold text-[20px] text-edblue group-hover:text-white mb-[6px]">
+          Reputación que se ve
+        </h5>
+        <p class="text-edgray2 group-hover:text-white/90">
+          Reseñas y calificaciones verificables; tu perfil muestra promedio y comentarios para dar confianza al cliente.
+        </p>
+      </div>
+
+      <!-- 3 -->
+      <div class="border border-[#e5e5e5] rounded-[10px] p-[22px] hover:bg-[#F92596] hover:border-[#F92596] group">
+        <h5 class="font-semibold text-[20px] text-edblue group-hover:text-white mb-[6px]">
+          Capacitación con respaldo
+        </h5>
+        <p class="text-edgray2 group-hover:text-white/90">
+          Inscripción a talleres, control de asistencias y certificaciones dentro del portal privado.
+        </p>
+      </div>
+
+
+    </div>
+
+    <!-- CTA -->
+    <div class="mt-[32px]">
+      <a href="#formcontact" class="ed-btn !bg-transparent border border-edpurple !text-edpurple hover:!bg-edpurple hover:!text-white">
+        Quiero uno de los 15 lugares
+      </a>
+    </div>
+  </div>
+</section>
+<!-- ABOUT SECTION END -->
+
+
+
+
+
+        <!-- CONTACT SECTION START -->
+        <section id="formcontact" class="py-[120px] xl:py-[80px] md:py-[60px] px-[20px]">
+            <div class="container mx-auto max-w-[1200px] px-[12px] xl:max-w-full">
+              <div class="grid grid-cols-1 gap-[60px] xl:gap-[40px] items-center">
+                <div>
+                  <h2 class="text-[40px] md:text-[35px] sm:text-[30px] xxs:text-[28px] font-semibold text-edblue mb-[7px]">
+                    Inscripción a piloto (15 lugares)
+                  </h2>
+                  <p class="text-edgray font-normal text-[16px] mb-[38px]">
+                    Completa tus datos <strong>exactamente como están registrados en Flexmls</strong>. Posteriormente, te enviaremos un correo con indicaciones de acceso.
+                  </p>
+          
+                    <!-- FORMULARIO: Piloto Usuarios Plataforma -->
+                    <section id="formcontact" class="py-[120px] xl:py-[80px] md:py-[60px] px-[20px]">
+                        <div class="container mx-auto max-w-[1200px] px-[12px] xl:max-w-full">
+                        <div class="grid grid-cols-1 gap-[60px] xl:gap-[40px] items-center">
+                            <div>
+                            <h2 class="text-[40px] md:text-[35px] sm:text-[30px] xxs:text-[28px] font-semibold text-edblue mb-[7px]">
+                                Inscripción al piloto
+                            </h2>
+                            <p class="text-edgray font-normal text-[16px] mb-[38px]">
+                                Regístrate con tus datos <strong>exactamente como en Flexmls</strong>:
+                                La confirmación te llega <strong>al instante</strong> con las indicaciones.
+                            </p>
+                    
+                            <form id="form-usuarios-plataforma" action="https://script.google.com/macros/s/AKfycbw_MihswNtWidJrhS1ZCRsz5yTQJrBHmxsWYQVu37K54x1pkz5Gfbu5_rkgf0yNWS09/exec" method="POST" class="grid grid-cols-2 gap-[30px] text-[16px] w-full" novalidate>
+                                <!-- Honeypot -->
+                                <input type="text" name="website" class="hidden" tabindex="-1" autocomplete="off" aria-hidden="true">
+                    
+                                <div>
+                                <label for="nombre" class="font-lato font-semibold text-edblue block mb-[12px]">Nombre completo*</label>
+                                <input type="text" name="nombre" id="nombre" placeholder="Ej. Fernanda Díaz" class="border border-[#ECECEC] h-[55px] px-[20px] rounded-[4px] w-full focus:outline-none" required>
+                                </div>
+                    
+                                <div>
+                                <label for="agencia" class="font-lato font-semibold text-edblue block mb-[12px]">Agencia / Inmobiliaria*</label>
+                                <input type="text" name="agencia" id="agencia" placeholder="Ej. Blue Coast Properties" class="border border-[#ECECEC] h-[55px] px-[20px] rounded-[4px] w-full focus:outline-none" required>
+                                </div>
+                    
+                                <div>
+                                <label for="telefono" class="font-lato font-semibold text-edblue block mb-[12px]">Teléfono* (10 dígitos)</label>
+                                <input type="tel" name="telefono" id="telefono" inputmode="numeric" pattern="[0-9]{10}" placeholder="Ej. 3221234567" class="border border-[#ECECEC] h-[55px] px-[20px] rounded-[4px] w-full focus:outline-none" required>
+                                </div>
+                    
+                                <div>
+                                <label for="correo" class="font-lato font-semibold text-edblue block mb-[12px]">Correo electrónico*</label>
+                                <input type="email" name="correo" id="correo" placeholder="tunombre@dominio.com" class="border border-[#ECECEC] h-[55px] px-[20px] rounded-[4px] w-full focus:outline-none" required>
+                                </div>
+                    
+                                <div class="col-span-2">
+                                <label for="tipo" class="font-lato font-semibold text-edblue block mb-[12px]">Tipo de perfil*</label>
+                                <select name="tipo" id="tipo" class="border border-[#ECECEC] h-[55px] px-[20px] rounded-[4px] w-full focus:outline-none" required>
+                                    <option value="" disabled selected>Selecciona una opción</option>
+                                    <option value="afiliado">Afiliado</option>
+                                    <option value="asociado">Asociado</option>
+                                </select>
+                                </div>
+                    
+                                <div class="col-span-2 flex items-start gap-3">
+                                <input type="checkbox" id="consent" required class="mt-[8px]">
+                                <label for="consent" class="text-[14px] text-edgray">Declaro que mis datos coinciden con Flexmls y acepto su verificación para el piloto.</label>
+                                </div>
+                    
+                                <input type="hidden" name="form_id" value="usuarios_plataforma_piloto" />
+                    
+                                <div>
+                                <button id="btn-upl" type="submit" class="bg-edpurple h-[55px] px-[24px] rounded-[10px] text-[16px] font-medium text-white hover:bg-edblue flex items-center gap-2">
+                                    <span id="btn-upl-text">Inscribirme al piloto</span>
+                                    <span class="icon"><i class="fa-solid fa-arrow-right-long"></i></span>
+                                </button>
+                                </div>
+                    
+                                <p class="col-span-2 text-[13px] text-edgray">Cupo limitado a 15 registros válidos. La confirmación llega de inmediato a tu correo.</p>
+                            </form>
+                            </div>
+                        </div>
+                        </div>
+                    </section>
+  
+                </div>
+              </div>
+            </div>
+          </section>
+        <!-- CONTACT SECTION END -->
+
+
+<!-- STATS SECTION START -->
+<section class="py-[80px] bg-edblue">
+    <div class="mx-[19.7%] xxxl:mx-[14.7%] xxl:mx-[9.7%] xl:mx-[3.2%] md:mx-[15px]">
+      <div class="flex md:flex-wrap gap-[70px] lg:gap-[50px] *:flex-auto">
+        <!-- single stat -->
+        <div class="text-white text-center md:w-[45%] shrink-0 pr-[80px] lg:pr-[60px] last:pr-0 border-r border-white/20 last:border-0 md:even:pr-0 md:even:border-r-0 xs:pr-0 xs:border-r-0">
+          <img src="assets/img/stat-1.png" alt="icon" class="w-max max-w-full mx-auto mb-[7px]">
+          <h3 class="font-bold text-[36px]">15</h3>
+          <h6 class="font-medium">Lugares en el piloto</h6>
+        </div>
+  
+        <!-- single stat -->
+        <div class="text-white text-center md:w-[45%] shrink-0 pr-[80px] lg:pr-[60px] last:pr-0 border-r border-white/20 last:border-0 md:even:pr-0 md:even:border-r-0 xs:pr-0 xs:border-r-0">
+          <img src="assets/img/stat-3.png" alt="icon" class="w-max max-w-full mx-auto mb-[7px]">
+          <h3 class="font-bold text-[36px]">100%</h3>
+          <h6 class="font-medium">Validación con Flexmls</h6>
+        </div>
+  
+        <!-- single stat -->
+        <div class="text-white text-center md:w-[45%] shrink-0 pr-[80px] lg:pr-[60px] last:pr-0 border-r border-white/20 last:border-0 md:even:pr-0 md:even:border-r-0 xs:pr-0 xs:border-r-0">
+          <img src="assets/img/stat-4.png" alt="icon" class="w-max max-w-full mx-auto mb-[7px]">
+          <h3 class="font-bold text-[36px]">Al instante</h3>
+          <h6 class="font-medium">Confirmación por correo</h6>
+        </div>
+  
+        <!-- single stat -->
+        <div class="text-white text-center md:w-[45%] shrink-0 pr-[80px] lg:pr-[60px] last:pr-0 border-r border-white/20 last:border-0 md:even:pr-0 md:even:border-r-0 xs:pr-0 xs:border-r-0">
+          <img src="assets/img/stat-2.png" alt="icon" class="w-max max-w-full mx-auto mb-[7px]">
+          <h3 class="font-bold text-[36px]">0</h3>
+          <h6 class="font-medium">Costo de inscripción al piloto</h6>
+        </div>
+      </div>
+    </div>
+  </section>
+  <!-- STATS SECTION END -->
+  
+
+
+        <!-- CTA 2 SECTION START -->
+        <section class="mt-[120px] xl:mt-[80px] md:mt-[60px] pb-[80px]">
+            <div class="mx-[19.7%] xxxl:mx-[14.7%] xxl:mx-[9.7%] xl:mx-[3.2%] md:mx-[15px] bg-[url('assets/img/cta-3-bg.jpg')] bg-no-repeat bg-cover bg-center rounded-[20px] overflow-hidden text-center py-[120px] xl:py-[80px] md:py-[60px] relative z-[1] before:absolute before:inset-0 before:bg-edpurple/80 before:-z-[1]">
+                <div class="max-w-[570px] mx-auto">
+                    <h6 class="ed-section-sub-title ed-section-sub-title--white mr-[48px]">Inscripción al piloto AMPI</h6>
+                    <h2 class="ed-section-title !text-white mb-[18px]">Aparece en el piloto AMPI y haz que te vean en serio</h2>
+                    <a href="#formcontact" class="ed-btn !h-[56px] !bg-white !text-black gap-[10px] hover:!bg-edyellow hover:!text-edblue">Solicita tu espacio ahora<span class="icon"><i class="fa-solid fa-arrow-right-long"></i></span></a>
+                </div>
+            </div>
+        </section>
+        <!-- CTA 2 SECTION END -->
+
+
+    </main>
+
+  <!-- FOOTER SECTION START -->
+  <footer class="bg-edblue relative z-[1] before:absolute before:inset-0 before:-z-[1] before:bg-[url('assets/img/footer-bg.jpg')] before:opacity-[7%] before:bg-no-repeat before:bg-cover before:bg-center text-white">
+    <div class="mx-[19.71%] xxxl:mx-[14.71%] xxl:mx-[9.71%] xl:mx-[5.71%] md:mx-[12px]">
+        <!-- footer top -->
+        <div class="flex flex-wrap justify-between gap-[35px] pt-[100px] pb-[58px] border-b border-white/20">
+            <!-- footer about -->
+            <div class="max-w-[370px] xxs:max-w-full">
+                <a href="index-2.html" class="inline-block mb-[23px]"><img src="assets/img/logoampi.png" alt="logo"></a>
+                <p class="text-[#D9D9D9] mb-[19px]">Asociación Mexicana de Profesionales Inmobiliarios Riviera Nayarit</p>
+
+                <ul class="space-y-[17px]">
+                    <li class="flex items-center gap-[8px]">
+                        <span class="icon"><img src="assets/img/call-icon-yellow.svg" alt="icon"></span>
+                        <a href="tel:+6108-666-0112" class="hover:text-edyellow">+52 322 297 5322</a>
+                    </li>
+
+                    <li class="flex items-center gap-[8px]">
+                        <span class="icon"><img src="assets/img/message-yellow.svg" alt="icon"></span>
+                        <a href="mailto:info@gmail.com" class="hover:text-edyellow">ampi.nayarit@gmail.com</a>
+                    </li>
+                </ul>
+            </div>
+
+            <!-- footer widget -->
+            <div class="max-w-[300px]">
+
+                <div>
+
+                    <!-- social links -->
+                    <div class="flex gap-[20px] mt-[30px]">
+                        <span class="pl-[30px] font-medium text-[#d9d9d9] relative before:absolute before:left-0 before:top-[50%] before:-translate-y-[50%] before:h-[1px] before:w-[20px] before:bg-[#d9d9d9]">Síguenos</span>
+                        <span class="inline-flex gap-[16px] text-[#d9d9d9]">
+                            <a href="https://www.facebook.com/AMPIRivieraNayarit" class="hover:text-edyellow"><i class="fa-brands fa-facebook-f"></i></a>
+                            <a href="https://www.tiktok.com/@ampi.riviera.naya" class="hover:text-edyellow"><i class="fa-brands fa-tiktok"></i></a>
+                            <a href="https://www.linkedin.com/company/ampi-riviera-nayarit/" class="hover:text-edyellow"><i class="fa-brands fa-linkedin-in"></i></a>
+                            <a href="https://www.youtube.com/@AMPIRivieraNayarit" class="hover:text-edyellow"><i class="fa-brands fa-youtube"></i></a>
+                            <a href="https://www.instagram.com/ampirivieranayarit/" class="hover:text-edyellow"><i class="fa-brands fa-instagram"></i></a>
+                        </span>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- footer bottom -->
+        <div class="flex flex-wrap items-center justify-between gap-[15px] pt-[20px] pb-[50px] text-[#d9d9d9]">
+            <p>&copy; Todos los Derechos Reservados <script>document.write(new Date().getFullYear());</script> por AMPI Riviera Nayarit</p>
+
+            <div class="flex flex-wrap gap-[40px] xxs:gap-[15px]">
+                <a href="http://ampirivieranayarit.com/copyright-policy/" class="hover:text-edyellow">Terminos y Condiciones</a>
+            </div>
+        </div>
+    </div>
+</footer>
+<!-- FOOTER SECTION END -->
+
+    <!-- js -->
+    <script src="assets/vendor/swiper/swiper-bundle.min.js"></script>
+    <script src="assets/vendor/fslightbox/fslightbox.js"></script>
+    <script src="assets/vendor/mixitup/mixitup.min.js"></script>
+    <script src="assets/vendor/slim-select/slimselect.min.js"></script>
+
+    <script src="assets/js/main.js"></script>
+    <!-- <script src="assets/js/header-2.js"></script> -->
+    <script src="assets/js/accordion.js"></script>
+
+    <script>
+        (function() {
+          const form = document.querySelector('#form-usuarios-plataforma');
+          if (!form) return;
+          const btn = document.querySelector('#btn-upl');
+          const btnText = document.querySelector('#btn-upl-text');
+        
+          form.addEventListener('submit', async function(e) {
+            e.preventDefault();
+            if (form.website && form.website.value) return; // honeypot
+            if (!form.checkValidity()) { form.reportValidity(); return; }
+        
+            btn.disabled = true;
+            btn.classList.add('opacity-70');
+            btnText.textContent = 'Enviando...';
+        
+            try {
+              const res = await fetch(form.action, {
+                method: 'POST',
+                body: new FormData(form)
+              });
+              const text = await res.text();
+        
+              // Manejamos los casos especiales primero
+              if (text.includes("Cupo agotado")) {
+                Swal.fire({
+                  icon: 'warning',
+                  title: '¡Cupo agotado!',
+                  text: 'El cupo para esta sesión ya está lleno. Gracias por tu interés.',
+                  confirmButtonColor: '#5B21B6'
+                });
+                return;
+              }
+        
+              if (text.includes("Ya existe un registro")) {
+                Swal.fire({
+                  icon: 'info',
+                  title: 'Ya estás registrado',
+                  text: 'Este correo o teléfono ya fue registrado para el piloto.',
+                  confirmButtonColor: '#5B21B6'
+                });
+                return;
+              }
+        
+              if (text.includes("Faltan campos")) {
+                Swal.fire({
+                  icon: 'error',
+                  title: 'Formulario incompleto',
+                  text: 'Por favor, completa todos los campos requeridos.',
+                  confirmButtonColor: '#5B21B6'
+                });
+                return;
+              }
+        
+              // Si no cayó en los anteriores: fue un éxito
+              Swal.fire({
+                icon: 'success',
+                title: '¡Registro recibido!',
+                text: 'Revisa tu correo: te enviamos las indicaciones de acceso al instante.',
+                confirmButtonColor: '#5B21B6'
+              });
+        
+              form.reset();
+        
+            } catch (err) {
+              Swal.fire({
+                icon: 'error',
+                title: 'Error',
+                text: 'Hubo un problema al enviar tu registro.',
+                confirmButtonColor: '#5B21B6'
+              });
+            } finally {
+              btn.disabled = false;
+              btn.classList.remove('opacity-70');
+              btnText.textContent = 'Inscribirme al piloto';
+            }
+          });
+        })();
+        </script>
+        
+        
+      
+      
+        
+</body>
+
+
+<!-- Mirrored from edutics.temptics.com/ by HTTrack Website Copier/3.x [XR&CO'2014], Thu, 19 Jun 2025 23:06:13 GMT -->
+</html>
